@@ -1,6 +1,7 @@
 package org.palmti.model.strategy;
 
 import java.util.EnumMap;
+import java.util.Random;
 
 public class StrategyRepo {
 
@@ -8,7 +9,7 @@ public class StrategyRepo {
 
     public StrategyRepo() {
         register( new PaperForTheWin());
-        register( new RandomStrat());
+        register( new RandomStrat(new Random()));
     }
 
     public void register( Strategy strat) {

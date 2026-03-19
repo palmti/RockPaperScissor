@@ -6,11 +6,15 @@ import java.util.Random;
 
 public class RandomStrat implements Strategy {
 
-    private final Random random = new Random();
+    private final Random random;
+
+    public RandomStrat(Random random) {
+        this.random = random;
+    }
 
     @Override
     public Choices pickChoice() {
-        return Choices.getByNum(random.nextInt(1,4));
+        return Choices.getByNum(random.nextInt(1, 4));
     }
 
     @Override
