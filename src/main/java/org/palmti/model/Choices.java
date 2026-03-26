@@ -29,4 +29,12 @@ public enum Choices {
             case PAPER -> opponentChoice == ROCK;
         };
     }
+
+    public Choices beatenBy() {
+        return switch (this) {
+            case ROCK -> PAPER;
+            case PAPER -> SCISSOR;
+            case SCISSOR -> ROCK;
+        };
+    }
 }
